@@ -3,7 +3,7 @@ extrato = []
 
 
 def mostrar_menu():
-    print("\n====== BANCO ======")
+    print("\n BANCO ")
     print("1 - Ver saldo")
     print("2 - Depositar")
     print("3 - Sacar")
@@ -45,7 +45,7 @@ while True:
             print("Saque realizado com sucesso.")
 
     elif opcao == "4":
-        print("\n====== EXTRATO ======")
+        print("\n EXTRATO ")
 
         if len(extrato) == 0:
             print("Não houveram operações.")
