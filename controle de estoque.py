@@ -2,7 +2,7 @@ produtos = []
 
 
 def menu():
-    print("\n====== CONTROLE DE ESTOQUE ======")
+    print("\n CONTROLE DE ESTOQUE ")
     print("1 - Adicionar produto")
     print("2 - Listar produtos")
     print("3 - Buscar produto")
@@ -43,7 +43,7 @@ while True:
         if len(produtos) == 0:
             print("Nenhum produto cadastrado.")
         else:
-            print("\n===== PRODUTOS =====")
+            print("\n PRODUTOS ")
             for i, produto in enumerate(produtos, start=1):
                 print(f"{i}. {produto['nome']}")
                 print(f"Quantidade: {produto['quantidade']}")
