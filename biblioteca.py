@@ -35,7 +35,7 @@ while True:
         if not livros:
             print("Nenhum livro cadastrado.")
         else:
-            print("\n====== LIVROS ======")
+            print("\n LIVROS ")
             for i, livro in enumerate(livros, start=1):
                 status = "Disponível" if livro["disponivel"] else "Emprestado"
                 print(f"\n{i}")
